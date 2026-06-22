@@ -1,0 +1,18 @@
+{
+  "name": "attswds-0800-pm-14-aprproject",
+  "version": "1.0.0",
+  "main": "index.js",
+ "scripts": {
+    "sanity": "npx playwright test --grep @sanity --project=firefox",
+    "regression": "npx playwright test --grep @smoke@regression --project=chrome"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.61.0",
+    "@types/node": "^25.9.3",
+    "allure-playwright": "^3.10.0"
+  }
+}

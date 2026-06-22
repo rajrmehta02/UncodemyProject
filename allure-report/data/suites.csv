@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","7526","@smoke@regression registration","chrome","2026-06-17","passed","2026-06-17","Registration and Login","TCcombine.spec.ts","",""
+"","6016","@smoke@regression registration","chromium","2026-06-17","passed","2026-06-17","Registration and Login","TCcombine.spec.ts","",""
